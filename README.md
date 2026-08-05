@@ -1,12 +1,11 @@
-<h1 align="center">Hi, I'm Charles 👋</h1>
+<h1 align="center">Hi, I'm Carlos 👋</h1>
 
 <p align="center">
-  <b>Early-career dev running a live production MCP platform — listed on Glama, with fixes merged into Mastra (26k★). Velora, a 61-tool production MCP server, is my proof of work. Open to my first role (part-time OK).</b>
+  <b>Backend &amp; AI engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (26k★). Velora, a 61-tool MCP server operated by Claude, ChatGPT and Gemini, is my proof of work.</b>
 </p>
 
 <p align="center">
   <a href="https://cv.somosvelora.com"><img src="https://img.shields.io/badge/Portfolio-cv.somosvelora.com-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://somosvelora.com/developers"><img src="https://img.shields.io/badge/Live_MCP-somosvelora.com%2Fdevelopers-6366f1?style=for-the-badge&logo=anthropic&logoColor=white" alt="Live MCP" /></a>
   <a href="mailto:gestiones@somosvelora.com"><img src="https://img.shields.io/badge/Contact-gestiones@somosvelora.com-2563eb?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -30,8 +29,13 @@ Real PRs to third-party projects — every link is live and verifiable.
 
 - [`mastra-ai/mastra#19604`](https://github.com/mastra-ai/mastra/pull/19604) — bound the stderr buffer in `mastra start` to prevent a `RangeError` *(TypeScript · 26k★ AI-agent framework)*
 - [`mastra-ai/mastra#19610`](https://github.com/mastra-ai/mastra/pull/19610) — add a depth limit to `safeStringify` to prevent a `RangeError` *(TypeScript · 26k★ AI-agent framework)*
+- [`mastra-ai/mastra#19675`](https://github.com/mastra-ai/mastra/pull/19675) — bound the stderr buffer in the `mastra` worker start path *(TypeScript · 26k★ AI-agent framework)*
 - [`0xMassi/webclaw#59`](https://github.com/0xMassi/webclaw/pull/59) — accept numeric MCP params sent as strings *(Rust · web-extraction MCP server)*
 - [`dgtlmoon/changedetection.io#4220`](https://github.com/dgtlmoon/changedetection.io/pull/4220) — extract `<title>` from pages with large `<head>` sections *(Python · 25k★ change-monitoring tool)*
+- [`lukevella/rallly#2436`](https://github.com/lukevella/rallly/pull/2436) — allow changing timezone on polls with no votes yet *(Next.js)*
+- [`relaticle/custom-fields#167`](https://github.com/relaticle/custom-fields/pull/167) — resolve dependent fields to fix a strict-mode crash *(Laravel/Filament)*
+- [`orhun/halp#403`](https://github.com/orhun/halp/pull/403) — migrate HTTP client to `ureq` v3 so the crate builds from source again *(Rust)*
+- [`tconbeer/textual-fastdatatable#153`](https://github.com/tconbeer/textual-fastdatatable/pull/153) — forward `render_markup` in the tooltip path to fix a JSON crash *(Python)*
 
 **Open / in review 🔁**
 
@@ -43,13 +47,9 @@ Real PRs to third-party projects — every link is live and verifiable.
 <details>
 <summary>8 more open PRs</summary>
 
-- [`lukevella/rallly#2436`](https://github.com/lukevella/rallly/pull/2436) — allow changing timezone on polls with no votes yet *(Next.js)*
 - [`formkit/tempo#84`](https://github.com/formkit/tempo/pull/84) — handle locales with an existing Unicode extension (e.g. `ar-u-nu-arab`) *(date/i18n lib)*
-- [`relaticle/custom-fields#167`](https://github.com/relaticle/custom-fields/pull/167) — resolve dependent fields to fix a strict-mode crash *(Laravel/Filament)*
-- [`orhun/halp#403`](https://github.com/orhun/halp/pull/403) — migrate HTTP client to `ureq` v3 so the crate builds from source again *(Rust)*
 - [`logchimp/logchimp#1789`](https://github.com/logchimp/logchimp/pull/1789) — enforce ownership in the comment destroy handler *(Node · auth fix)*
 - [`velobase/velobase-harness#31`](https://github.com/velobase/velobase-harness/pull/31) — stop baking `.env` secrets into Docker image layers *(security)*
-- [`tconbeer/textual-fastdatatable#153`](https://github.com/tconbeer/textual-fastdatatable/pull/153) — forward `render_markup` in the tooltip path to fix a JSON crash *(Python)*
 - [`terminalwire/ruby#25`](https://github.com/terminalwire/ruby/pull/25) — unknown command should exit 1 and write to stderr *(Ruby/Rails)*
 
 </details>
@@ -70,17 +70,15 @@ Public companions: **[velora-mcp](https://github.com/crossi-dev/velora-mcp)** (t
 
 > **Built with** Claude Code · **Powered by** Google Cloud + Vertex AI (Gemini).
 
-### 🔎 Also shipped — Veripóliza
+### 🔎 Also shipped — a document-extraction engine (client work)
 
-**[Veripóliza](https://poliza-demo-901300139957.us-central1.run.app)** is an insurance certificate-of-coverage PDF verification engine. It sits between two APIs — one hands over certificate PDFs, one receives the extracted data — and replaces the manual step of retyping certificate fields.
+PDFs in, structured and validated JSON out — or an explicit refusal. There is no third option.
 
-- **Reads certificate PDFs → structured, validated JSON** — policy number, coverage dates, and each insured person's name and DNI
-- **A Gemini model-consensus pipeline** on Google Cloud Run (scale-to-zero)
-- **Proven on real data** — extracts 5/5 insured correctly from a real Sancor Seguros accident-coverage certificate, matching ground-truth policy number, coverage dates, and every name + DNI
+- **Deterministic guardrails, not model consensus** — strict schema, shape validation on every response, and fail-closed behaviour when a document doesn't conform. If certainty isn't near-total, the document is held for human review with every reason attached, not just the first.
+- **An evaluation harness that scores accuracy, cost and latency together** across hand-verified documents. Two things it found: cutting 55% of the prompt cost 0.3 points of accuracy, and the scorer itself was dropping fully-failed documents from the sample instead of counting them as zero — a metric that only measures what the system produced cannot see what it omitted.
+- **Node.js / TypeScript + Express on Google Cloud Run**, scale-to-zero.
 
-Public repo: **[veripoliza](https://github.com/crossi-dev/veripoliza)** · **[Live demo](https://poliza-demo-901300139957.us-central1.run.app)**.
-
-> **Built with** Claude Code · **Powered by** Google Cloud (Gemini).
+Client work, so the code and the documents stay private.
 
 ### 🔐 Also built — nanoclaw (security-focused Teams agent for Outlook)
 
