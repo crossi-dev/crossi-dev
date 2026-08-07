@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Carlos 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; AI engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (26k★). Velora, a 61-tool MCP server operated by Claude, ChatGPT and Gemini, is my proof of work.</b>
+  <b>Backend &amp; AI engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (27k★). Velora, a 61-tool MCP server operated by Claude, ChatGPT and Gemini, is my proof of work.</b>
 </p>
 
 <p align="center">
@@ -27,11 +27,11 @@ Real PRs to third-party projects — every link is live and verifiable.
 
 **Merged ✅**
 
-- [`mastra-ai/mastra#19604`](https://github.com/mastra-ai/mastra/pull/19604) — bound the stderr buffer in `mastra start` to prevent a `RangeError` *(TypeScript · 26k★ AI-agent framework)*
-- [`mastra-ai/mastra#19610`](https://github.com/mastra-ai/mastra/pull/19610) — add a depth limit to `safeStringify` to prevent a `RangeError` *(TypeScript · 26k★ AI-agent framework)*
-- [`mastra-ai/mastra#19675`](https://github.com/mastra-ai/mastra/pull/19675) — bound the stderr buffer in the `mastra` worker start path *(TypeScript · 26k★ AI-agent framework)*
+- [`mastra-ai/mastra#19604`](https://github.com/mastra-ai/mastra/pull/19604) — bound the stderr buffer in `mastra start` to prevent a `RangeError` *(TypeScript · 27k★ AI-agent framework)*
+- [`mastra-ai/mastra#19610`](https://github.com/mastra-ai/mastra/pull/19610) — add a depth limit to `safeStringify` to prevent a `RangeError` *(TypeScript · 27k★ AI-agent framework)*
+- [`mastra-ai/mastra#19675`](https://github.com/mastra-ai/mastra/pull/19675) — bound the stderr buffer in the `mastra` worker start path *(TypeScript · 27k★ AI-agent framework)*
 - [`0xMassi/webclaw#59`](https://github.com/0xMassi/webclaw/pull/59) — accept numeric MCP params sent as strings *(Rust · web-extraction MCP server)*
-- [`dgtlmoon/changedetection.io#4220`](https://github.com/dgtlmoon/changedetection.io/pull/4220) — extract `<title>` from pages with large `<head>` sections *(Python · 25k★ change-monitoring tool)*
+- [`dgtlmoon/changedetection.io#4220`](https://github.com/dgtlmoon/changedetection.io/pull/4220) — extract `<title>` from pages with large `<head>` sections *(Python · 33k★ change-monitoring tool)*
 - [`lukevella/rallly#2436`](https://github.com/lukevella/rallly/pull/2436) — allow changing timezone on polls with no votes yet *(Next.js)*
 - [`relaticle/custom-fields#167`](https://github.com/relaticle/custom-fields/pull/167) — resolve dependent fields to fix a strict-mode crash *(Laravel/Filament)*
 - [`orhun/halp#403`](https://github.com/orhun/halp/pull/403) — migrate HTTP client to `ureq` v3 so the crate builds from source again *(Rust)*
