@@ -36,16 +36,16 @@ Real PRs to third-party projects — every link is live and verifiable.
 - [`relaticle/custom-fields#167`](https://github.com/relaticle/custom-fields/pull/167) — resolve dependent fields to fix a strict-mode crash *(Laravel/Filament)*
 - [`orhun/halp#403`](https://github.com/orhun/halp/pull/403) — migrate HTTP client to `ureq` v3 so the crate builds from source again *(Rust)*
 - [`tconbeer/textual-fastdatatable#153`](https://github.com/tconbeer/textual-fastdatatable/pull/153) — forward `render_markup` in the tooltip path to fix a JSON crash *(Python)*
+- [`next-safe-action/next-safe-action#460`](https://github.com/next-safe-action/next-safe-action/pull/460) — document passing a safe action directly to the `form` action prop *(TypeScript · docs)*
 
 **Open / in review 🔁**
 
 - [`PeculiarVentures/x509#142`](https://github.com/PeculiarVentures/x509/pull/142) — harden GeneralizedTime to whole seconds in cert/CRL generators *(TypeScript · X.509 crypto)*
 - [`encoredev/encore#2484`](https://github.com/encoredev/encore/pull/2484) — update deprecated GitHub Actions to current versions *(Go · backend framework)*
 - [`RBND-studio/flows-sdk#704`](https://github.com/RBND-studio/flows-sdk/pull/704) — keep `PathnameProvider` mounted so changing `userId` doesn't break hook count *(React)*
-- [`next-safe-action/next-safe-action#459`](https://github.com/next-safe-action/next-safe-action/pull/459) — accept safe actions directly in the `form` action prop *(TypeScript types)*
 
 <details>
-<summary>8 more open PRs</summary>
+<summary>4 more open PRs</summary>
 
 - [`formkit/tempo#84`](https://github.com/formkit/tempo/pull/84) — handle locales with an existing Unicode extension (e.g. `ar-u-nu-arab`) *(date/i18n lib)*
 - [`logchimp/logchimp#1789`](https://github.com/logchimp/logchimp/pull/1789) — enforce ownership in the comment destroy handler *(Node · auth fix)*
