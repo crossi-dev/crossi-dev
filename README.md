@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Carlos 👋</h1>
 
 <p align="center">
-  <b>AI Forward Deployment Engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (30k★). Velora, a 61-tool MCP server operated by Claude, ChatGPT and Gemini, is my proof of work.</b>
+  <b>AI Forward Deployment Engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (30k★). Velora, a 62-tool MCP server (61 live) in production at somosvelora.com/api/mcp (auth required), with a public 50-tool demo at tools.somosvelora.com, is my proof of work.</b>
 </p>
 
 <p align="center">
