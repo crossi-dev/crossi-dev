@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Carlos 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; AI engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (27k★). Velora, a 61-tool MCP server operated by Claude, ChatGPT and Gemini, is my proof of work.</b>
+  <b>AI Forward Deployment Engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (30k★). Velora, a 62-tool MCP server (61 live) in production at somosvelora.com/api/mcp (auth required), with a public 50-tool demo at tools.somosvelora.com, is my proof of work.</b>
 </p>
 
 <p align="center">
@@ -27,34 +27,29 @@ Real PRs to third-party projects — every link is live and verifiable.
 
 **Merged ✅**
 
-- [`mastra-ai/mastra#19604`](https://github.com/mastra-ai/mastra/pull/19604) — bound the stderr buffer in `mastra start` to prevent a `RangeError` *(TypeScript · 27k★ AI-agent framework)*
-- [`mastra-ai/mastra#19610`](https://github.com/mastra-ai/mastra/pull/19610) — add a depth limit to `safeStringify` to prevent a `RangeError` *(TypeScript · 27k★ AI-agent framework)*
-- [`mastra-ai/mastra#19675`](https://github.com/mastra-ai/mastra/pull/19675) — bound the stderr buffer in the `mastra` worker start path *(TypeScript · 27k★ AI-agent framework)*
+- [`mastra-ai/mastra#19604`](https://github.com/mastra-ai/mastra/pull/19604) — bound the stderr buffer in `mastra start` to prevent a `RangeError` *(TypeScript · 30k★ AI-agent framework)*
+- [`mastra-ai/mastra#19610`](https://github.com/mastra-ai/mastra/pull/19610) — add a depth limit to `safeStringify` to prevent a `RangeError` *(TypeScript · 30k★ AI-agent framework)*
+- [`mastra-ai/mastra#19675`](https://github.com/mastra-ai/mastra/pull/19675) — bound the stderr buffer in the `mastra` worker start path *(TypeScript · 30k★ AI-agent framework)*
 - [`0xMassi/webclaw#59`](https://github.com/0xMassi/webclaw/pull/59) — accept numeric MCP params sent as strings *(Rust · web-extraction MCP server)*
-- [`dgtlmoon/changedetection.io#4220`](https://github.com/dgtlmoon/changedetection.io/pull/4220) — extract `<title>` from pages with large `<head>` sections *(Python · 33k★ change-monitoring tool)*
+- [`dgtlmoon/changedetection.io#4220`](https://github.com/dgtlmoon/changedetection.io/pull/4220) — extract `<title>` from pages with large `<head>` sections *(Python · 36k★ change-monitoring tool)*
 - [`lukevella/rallly#2436`](https://github.com/lukevella/rallly/pull/2436) — allow changing timezone on polls with no votes yet *(Next.js)*
 - [`relaticle/custom-fields#167`](https://github.com/relaticle/custom-fields/pull/167) — resolve dependent fields to fix a strict-mode crash *(Laravel/Filament)*
 - [`orhun/halp#403`](https://github.com/orhun/halp/pull/403) — migrate HTTP client to `ureq` v3 so the crate builds from source again *(Rust)*
 - [`tconbeer/textual-fastdatatable#153`](https://github.com/tconbeer/textual-fastdatatable/pull/153) — forward `render_markup` in the tooltip path to fix a JSON crash *(Python)*
 - [`next-safe-action/next-safe-action#460`](https://github.com/next-safe-action/next-safe-action/pull/460) — document passing a safe action directly to the `form` action prop *(TypeScript · docs)*
+- [`formkit/tempo#84`](https://github.com/formkit/tempo/pull/84) — handle locales with an existing Unicode extension (e.g. `ar-u-nu-arab`) *(date/i18n lib)*
+- [`velobase/velobase-harness#31`](https://github.com/velobase/velobase-harness/pull/31) — stop baking `.env` secrets into Docker image layers *(security)*
 
 **Open / in review 🔁**
 
-- [`PeculiarVentures/x509#142`](https://github.com/PeculiarVentures/x509/pull/142) — harden GeneralizedTime to whole seconds in cert/CRL generators *(TypeScript · X.509 crypto)*
-- [`encoredev/encore#2484`](https://github.com/encoredev/encore/pull/2484) — update deprecated GitHub Actions to current versions *(Go · backend framework)*
-- [`RBND-studio/flows-sdk#704`](https://github.com/RBND-studio/flows-sdk/pull/704) — keep `PathnameProvider` mounted so changing `userId` doesn't break hook count *(React)*
-
-<details>
-<summary>4 more open PRs</summary>
-
-- [`formkit/tempo#84`](https://github.com/formkit/tempo/pull/84) — handle locales with an existing Unicode extension (e.g. `ar-u-nu-arab`) *(date/i18n lib)*
 - [`logchimp/logchimp#1789`](https://github.com/logchimp/logchimp/pull/1789) — enforce ownership in the comment destroy handler *(Node · auth fix)*
-- [`velobase/velobase-harness#31`](https://github.com/velobase/velobase-harness/pull/31) — stop baking `.env` secrets into Docker image layers *(security)*
 - [`terminalwire/ruby#25`](https://github.com/terminalwire/ruby/pull/25) — unknown command should exit 1 and write to stderr *(Ruby/Rails)*
 
-</details>
-
 > Full list: [PRs authored by `crossi-dev`](https://github.com/search?q=is%3Apr+author%3Acrossi-dev+archived%3Afalse&type=pullrequests).
+
+### 🏢 Current work — Mapp
+
+A multi-agent assistant for an auto-insurance brokerage.
 
 ### 🚀 Featured project — Velora
 
