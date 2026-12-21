@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Carlos 👋</h1>
 
 <p align="center">
-  <b>AI Forward Deployment Engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (30k★). Velora, a 62-tool MCP server (61 live) in production at somosvelora.com/api/mcp (auth required), with a public 50-tool demo at tools.somosvelora.com, is my proof of work.</b>
+  <b>AI Forward Deployment Engineer. I build production-grade AI systems — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (30k★). Velora, a 62-tool MCP server (61 live) deployed on Google Cloud Run at somosvelora.com/api/mcp (auth required), with a free public 50-tool demo on fictional data at tools.somosvelora.com, is my proof of work — a portfolio project, no customers yet.</b>
 </p>
 
 <p align="center">
@@ -53,13 +53,13 @@ A multi-agent assistant for an auto-insurance brokerage.
 
 ### 🚀 Featured project — Velora
 
-The proof I can ship the hard stuff. **[Velora](https://cv.somosvelora.com)** is an AI-native, multi-agent commerce platform running in production on Google Cloud — a Supervisor that coordinates specialized agents (sales, payments, invoicing, shipping) which talk to *other companies'* agents over an open **A2A (Agent-to-Agent)** protocol.
+The proof I can ship the hard stuff. **[Velora](https://cv.somosvelora.com)** is an AI-native, multi-agent commerce platform deployed on Google Cloud Run as a portfolio project — no customers yet. A Supervisor coordinates specialized agents (sales, payments, invoicing, shipping) over the open **A2A (Agent-to-Agent)** protocol.
 
 - **Commerce end-to-end in chat** — product → sale → payment link → receipt → invoice → shipment
 - **A multi-agent system** — each agent carries its own Ed25519 cryptographic identity over a shared A2A bus
 - **An MCP server** — exposes operations (sales, payments, fiscal, logistics) to any MCP client, with per-tenant auth
-- **Real integrations** — MercadoPago payments, ARCA/AFIP e-invoicing (real CAE), and Meta WhatsApp Cloud API, live in production; Andreani logistics integrated in sandbox
-- **Production hardening** — hexagonal architecture, multi-tenant isolation, idempotent money operations, audit logging
+- **Integrations** — MercadoPago payments via the official MercadoPago SDK, ARCA/AFIP e-invoicing over the official WSAA/WSFE web services, and Meta WhatsApp Cloud API, wired into the deployed server; Andreani logistics integrated in sandbox
+- **Production-grade hardening** — hexagonal architecture, multi-tenant isolation, idempotent money operations, audit logging
 
 Public companions: **[velora-mcp](https://github.com/crossi-dev/velora-mcp)** (the MCP server) · **[velora-track3](https://github.com/crossi-dev/velora-track3)** (A2A interoperability layer, Google AI Agents Challenge) · **[latam-tools](https://github.com/crossi-dev/latam-tools)** (Argentina CUIT validation + AFIP QR, pure MCP tools).
 
