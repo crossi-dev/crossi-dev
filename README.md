@@ -63,7 +63,7 @@ The proof I can ship the hard stuff. **[Velora](https://cv.somosvelora.com)** is
 
 Public companions: **[velora-mcp](https://github.com/crossi-dev/velora-mcp)** (the MCP server) · **[velora-track3](https://github.com/crossi-dev/velora-track3)** (A2A interoperability layer, Google AI Agents Challenge) · **[latam-tools](https://github.com/crossi-dev/latam-tools)** (Argentina CUIT validation + AFIP QR, pure MCP tools).
 
-> **Built with** Claude Code · **Powered by** Google Cloud + Vertex AI (Gemini).
+> **Built with** Claude Code · **Powered by** Google Cloud + Vertex AI (Gemini) and Claude (Anthropic): the Supervisor answers with Claude Haiku first and falls back to Gemini; every other agent runs on Gemini.
 
 ### 🔎 Also shipped — a document-extraction engine (client work)
 
