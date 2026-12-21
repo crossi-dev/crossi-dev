@@ -69,7 +69,7 @@ Public companions: **[velora-mcp](https://github.com/crossi-dev/velora-mcp)** (t
 
 PDFs in, structured and validated JSON out — or an explicit refusal. There is no third option.
 
-- **Deterministic guardrails, not model consensus** — strict schema, shape validation on every response, and fail-closed behaviour when a document doesn't conform. If certainty isn't near-total, the document is held for human review with every reason attached, not just the first.
+- **Deterministic guardrails plus a two-reader cross-check** — two independent model reads compared field by field to surface disagreement (an optional arbiter model breaks ties), plus a strict schema, shape validation on every response, and fail-closed behaviour when a document doesn't conform. The cross-check finds the doubt; the deterministic checks decide what ships: if certainty isn't near-total, the document is held for human review with every reason attached, not just the first.
 - **An evaluation harness that scores accuracy, cost and latency together** across hand-verified documents. Two things it found: cutting 55% of the prompt cost 0.3 points of accuracy, and the scorer itself was dropping fully-failed documents from the sample instead of counting them as zero — a metric that only measures what the system produced cannot see what it omitted.
 - **Node.js / TypeScript + Express on Google Cloud Run**, scale-to-zero.
 
