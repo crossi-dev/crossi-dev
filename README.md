@@ -58,7 +58,7 @@ The proof I can ship the hard stuff. **[Velora](https://cv.somosvelora.com)** is
 - **Commerce end-to-end in chat** — product → sale → payment link → receipt → invoice → shipment
 - **A multi-agent system** — each agent carries its own Ed25519 cryptographic identity over a shared A2A bus
 - **An MCP server** — exposes operations (sales, payments, fiscal, logistics) to any MCP client, with per-tenant auth
-- **Integrations** — MercadoPago payments via the official MercadoPago SDK, ARCA/AFIP e-invoicing (real CAE), and Meta WhatsApp Cloud API, wired into the deployed server; Andreani logistics integrated in sandbox
+- **Integrations** — MercadoPago payments via the official MercadoPago SDK, ARCA/AFIP e-invoicing over the official WSAA/WSFE web services, and Meta WhatsApp Cloud API, wired into the deployed server; Andreani logistics integrated in sandbox
 - **Production-grade hardening** — hexagonal architecture, multi-tenant isolation, idempotent money operations, audit logging
 
 Public companions: **[velora-mcp](https://github.com/crossi-dev/velora-mcp)** (the MCP server) · **[velora-track3](https://github.com/crossi-dev/velora-track3)** (A2A interoperability layer, Google AI Agents Challenge) · **[latam-tools](https://github.com/crossi-dev/latam-tools)** (Argentina CUIT validation + AFIP QR, pure MCP tools).
