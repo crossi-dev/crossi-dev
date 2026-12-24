@@ -1,99 +1,99 @@
-<h1 align="center">Hi, I'm Carlos 👋</h1>
+# Carlos Rossi
 
-<p align="center">
-  <b>Backend &amp; AI engineer. I ship production systems that move real money — and 3 of my pull requests are merged into <a href="https://github.com/mastra-ai/mastra">Mastra</a> (27k★). Velora, a 61-tool MCP server operated by Claude, ChatGPT and Gemini, is my proof of work.</b>
-</p>
+I build AI products end to end: the agents, the web app, the integrations and the production server. AI engineer and full stack developer in Mendoza, Argentina, working remotely.
 
-<p align="center">
-  <a href="https://cv.somosvelora.com"><img src="https://img.shields.io/badge/Portfolio-cv.somosvelora.com-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:gestiones@somosvelora.com"><img src="https://img.shields.io/badge/Contact-gestiones@somosvelora.com-2563eb?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
-</p>
+I work with small scopes and strict checks. Agents prepare the work, and a person approves the steps where a mistake is expensive.
 
----
+[Portfolio](https://cv.somosvelora.com) · [gestiones@somosvelora.com](mailto:gestiones@somosvelora.com)
 
-### 🛠️ What I do
+## Main projects
 
-I build and ship software with Claude Code — **MCP tools, AI agents, integrations**, and the unglamorous bug-fixes that keep real products moving. Fast, scoped, and verified.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/size-dark.svg">
+  <img src="assets/size-light.svg" width="480" alt="Lines of code. Velora: 249,499. Mapp AI Autos: 289,385. Document readers: 13,215. Each bar splits app code from tests; the table below has the figures.">
+</picture>
 
-The way I work is the way I prove it: I send real fixes upstream to the open-source projects I use. Runtime-verified, minimal-diff, tied to a real issue. The list below is public and checkable.
+### [Velora](https://somosvelora.com): a shop run by AI agents
 
-If something on your stack is stuck, broken, or just sitting in the backlog — that's the work.
+An end-to-end commerce platform for small shops in Argentina. One conversation goes from the catalog to the sale, the payment link, the electronic invoice and the shipment. I am its sole founder and developer, and it is in production.
 
-### 🔀 Recent open-source contributions
+- A supervisor and eight specialist agents talk over the A2A protocol, each with its own signed identity.
+- An MCP server with 61 live tools lets Claude, ChatGPT or Gemini run the same operations.
+- It connects to MercadoPago, ARCA electronic invoicing and WhatsApp. Shipping with Andreani runs in simulated mode.
+- Next.js, React, TypeScript, PostgreSQL, Google ADK, Vertex AI, Claude and Cloud Run.
 
-Real PRs to third-party projects — every link is live and verifiable.
+Try it without an account: [tools.somosvelora.com](https://tools.somosvelora.com) serves 50 of its tools on sample data.
+Public code: [velora-track3](https://github.com/crossi-dev/velora-track3) (the multi-agent system, June 2026 snapshot), [velora-mcp-demo](https://github.com/crossi-dev/velora-mcp-demo) (the demo server) and [velora-mcp](https://github.com/crossi-dev/velora-mcp) (docs for the production server).
 
-> I scope and drive these fixes with Claude Code, then verify each at runtime — the method is the point.
+### Mapp AI Autos: an AI product for car insurance
 
-**Merged ✅**
+Built at Insursoft and in production. The code is private.
 
-- [`mastra-ai/mastra#19604`](https://github.com/mastra-ai/mastra/pull/19604) — bound the stderr buffer in `mastra start` to prevent a `RangeError` *(TypeScript · 27k★ AI-agent framework)*
-- [`mastra-ai/mastra#19610`](https://github.com/mastra-ai/mastra/pull/19610) — add a depth limit to `safeStringify` to prevent a `RangeError` *(TypeScript · 27k★ AI-agent framework)*
-- [`mastra-ai/mastra#19675`](https://github.com/mastra-ai/mastra/pull/19675) — bound the stderr buffer in the `mastra` worker start path *(TypeScript · 27k★ AI-agent framework)*
-- [`0xMassi/webclaw#59`](https://github.com/0xMassi/webclaw/pull/59) — accept numeric MCP params sent as strings *(Rust · web-extraction MCP server)*
-- [`dgtlmoon/changedetection.io#4220`](https://github.com/dgtlmoon/changedetection.io/pull/4220) — extract `<title>` from pages with large `<head>` sections *(Python · 33k★ change-monitoring tool)*
-- [`lukevella/rallly#2436`](https://github.com/lukevella/rallly/pull/2436) — allow changing timezone on polls with no votes yet *(Next.js)*
-- [`relaticle/custom-fields#167`](https://github.com/relaticle/custom-fields/pull/167) — resolve dependent fields to fix a strict-mode crash *(Laravel/Filament)*
-- [`orhun/halp#403`](https://github.com/orhun/halp/pull/403) — migrate HTTP client to `ureq` v3 so the crate builds from source again *(Rust)*
-- [`tconbeer/textual-fastdatatable#153`](https://github.com/tconbeer/textual-fastdatatable/pull/153) — forward `render_markup` in the tooltip path to fix a JSON crash *(Python)*
-- [`next-safe-action/next-safe-action#460`](https://github.com/next-safe-action/next-safe-action/pull/460) — document passing a safe action directly to the `form` action prop *(TypeScript · docs)*
+- It covers the everyday work of a car insurance brokerage: quotes, policies, renewals, collections and claims.
+- I build it end to end: product, interface, server, AI features, tests and deployment.
+- TypeScript, Node.js, React, SQL, Claude API and Google Cloud.
 
-**Open / in review 🔁**
+### Document readers: from PDF to structured data
 
-- [`PeculiarVentures/x509#142`](https://github.com/PeculiarVentures/x509/pull/142) — harden GeneralizedTime to whole seconds in cert/CRL generators *(TypeScript · X.509 crypto)*
-- [`encoredev/encore#2484`](https://github.com/encoredev/encore/pull/2484) — update deprecated GitHub Actions to current versions *(Go · backend framework)*
-- [`RBND-studio/flows-sdk#704`](https://github.com/RBND-studio/flows-sdk/pull/704) — keep `PathnameProvider` mounted so changing `userId` doesn't break hook count *(React)*
+Built at Insursoft, where I am the main developer, and in production. The code is private.
+
+- They turn PDF documents into structured data that other systems can use, so nobody has to retype them.
+- I build the reading, the validation, the tests and the deployment.
+- TypeScript, Node.js, PostgreSQL, Docker and Claude API.
+
+### [Planet Escaper](https://planet-escaper.netlify.app): a turn-based RPG for the browser
+
+In development, and [already playable](https://planet-escaper.netlify.app) on a phone or a computer, in Spanish. Four half-machine heroes climb a tower of five levels to catch the last ship.
+
+- Dice, critical hits, hidden weak spots, robots that merge from one level to the next, and a final boss.
+- Plain JavaScript and canvas, with no game engine. The pixel art is drawn by code and the music is original.
+- Simulated battles tune the difficulty of each level. About 23,000 lines, 17,000 of them tests.
+
+## The work behind it
+
+Counted in my own repositories, up to December 22, 2026.
+
+| | Velora | Mapp AI Autos | Document readers |
+|---|---:|---:|---:|
+| Lines of app code | 173,836 | 62,046 | 6,648 |
+| Lines of tests | 75,663 | 227,339 | 6,567 |
+| Test files | 423 | 850 | 58 |
+| Merged pull requests | 91 | 161 | 26 |
+| Since | March | September | July |
+
+Lines leave out blanks, comments, generated files, dependencies, data and documents. The readers are a team project, and I wrote about 60% of their lines.
+
+## Open source
+
+16 pull requests merged into other people's projects. Three are in [Mastra](https://github.com/mastra-ai/mastra), the TypeScript agent framework, and stop crashes in its CLI and storage layer: [#19604](https://github.com/mastra-ai/mastra/pull/19604), [#19610](https://github.com/mastra-ai/mastra/pull/19610) and [#19675](https://github.com/mastra-ai/mastra/pull/19675).
 
 <details>
-<summary>4 more open PRs</summary>
+<summary>The other 13</summary>
 
-- [`formkit/tempo#84`](https://github.com/formkit/tempo/pull/84) — handle locales with an existing Unicode extension (e.g. `ar-u-nu-arab`) *(date/i18n lib)*
-- [`logchimp/logchimp#1789`](https://github.com/logchimp/logchimp/pull/1789) — enforce ownership in the comment destroy handler *(Node · auth fix)*
-- [`velobase/velobase-harness#31`](https://github.com/velobase/velobase-harness/pull/31) — stop baking `.env` secrets into Docker image layers *(security)*
-- [`terminalwire/ruby#25`](https://github.com/terminalwire/ruby/pull/25) — unknown command should exit 1 and write to stderr *(Ruby/Rails)*
+| Project | Change |
+|---|---|
+| [changedetection.io #4220](https://github.com/dgtlmoon/changedetection.io/pull/4220) | Read the page title when the `<head>` is large |
+| [Rallly #2436](https://github.com/lukevella/rallly/pull/2436) | Allow changing the time zone of a poll with no votes |
+| [Inbox Zero #2841](https://github.com/elie222/inbox-zero/pull/2841) | Accessible name for the demo video button |
+| [FastMCP #295](https://github.com/punkpeye/fastmcp/pull/295) | Support version 6 of `jose` |
+| [velobase-harness #31](https://github.com/velobase/velobase-harness/pull/31) | Stop copying `.env` secrets into Docker images |
+| [webclaw #59](https://github.com/0xMassi/webclaw/pull/59) | Accept numeric MCP parameters sent as text |
+| [Tempo #84](https://github.com/formkit/tempo/pull/84) | Handle locales that already carry a Unicode extension |
+| [next-safe-action #460](https://github.com/next-safe-action/next-safe-action/pull/460) | Document passing an action straight to a form |
+| [halp #403](https://github.com/orhun/halp/pull/403) | Move to `ureq` 3 so it builds from source again |
+| [textual-fastdatatable #153](https://github.com/tconbeer/textual-fastdatatable/pull/153) | Fix a crash when a tooltip shows JSON |
+| [custom-fields #167](https://github.com/relaticle/custom-fields/pull/167) | Fix a strict-mode crash in dependent fields |
+| [relaticle #352](https://github.com/relaticle/relaticle/pull/352) | Remove a placeholder title that could never show |
+| [3-Common SDK #98](https://github.com/3-Common/sdk/pull/98) | Stop sending a content type on requests with no body (Node SDK) |
 
 </details>
 
-> Full list: [PRs authored by `crossi-dev`](https://github.com/search?q=is%3Apr+author%3Acrossi-dev+archived%3Afalse&type=pullrequests).
+## Other projects
 
-### 🚀 Featured project — Velora
-
-The proof I can ship the hard stuff. **[Velora](https://cv.somosvelora.com)** is an AI-native, multi-agent commerce platform running in production on Google Cloud — a Supervisor that coordinates specialized agents (sales, payments, invoicing, shipping) which talk to *other companies'* agents over an open **A2A (Agent-to-Agent)** protocol.
-
-- **Commerce end-to-end in chat** — product → sale → payment link → receipt → invoice → shipment
-- **A multi-agent system** — each agent carries its own Ed25519 cryptographic identity over a shared A2A bus
-- **An MCP server** — exposes operations (sales, payments, fiscal, logistics) to any MCP client, with per-tenant auth
-- **Real integrations** — MercadoPago payments, ARCA/AFIP e-invoicing (real CAE), and Meta WhatsApp Cloud API, live in production; Andreani logistics integrated in sandbox
-- **Production hardening** — hexagonal architecture, multi-tenant isolation, idempotent money operations, audit logging
-
-Public companions: **[velora-mcp](https://github.com/crossi-dev/velora-mcp)** (the MCP server) · **[velora-track3](https://github.com/crossi-dev/velora-track3)** (A2A interoperability layer, Google AI Agents Challenge) · **[latam-tools](https://github.com/crossi-dev/latam-tools)** (Argentina CUIT validation + AFIP QR, pure MCP tools).
-
-> **Built with** Claude Code · **Powered by** Google Cloud + Vertex AI (Gemini).
-
-### 🔎 Also shipped — a document-extraction engine (client work)
-
-PDFs in, structured and validated JSON out — or an explicit refusal. There is no third option.
-
-- **Deterministic guardrails, not model consensus** — strict schema, shape validation on every response, and fail-closed behaviour when a document doesn't conform. If certainty isn't near-total, the document is held for human review with every reason attached, not just the first.
-- **An evaluation harness that scores accuracy, cost and latency together** across hand-verified documents. Two things it found: cutting 55% of the prompt cost 0.3 points of accuracy, and the scorer itself was dropping fully-failed documents from the sample instead of counting them as zero — a metric that only measures what the system produced cannot see what it omitted.
-- **Node.js / TypeScript + Express on Google Cloud Run**, scale-to-zero.
-
-Client work, so the code and the documents stay private.
-
-### 🔐 Also built — nanoclaw (security-focused Teams agent for Outlook)
-
-**nanoclaw** is a Microsoft Teams agent that gives employees a natural-language interface over their Outlook inbox and calendar. Mention `@nanoclaw` in a chat and it reads mail, reads the calendar, drafts emails, and creates events — always asking for explicit confirmation before any write.
-
-- **Brain:** Claude via a tool-use loop; official Microsoft 365 Agents / Teams SDK; the `olk` Outlook CLI for mail and calendar access
-- **Security engineering:** fail-closed allow-list, a write-confirmation gate on every send/create, an untrusted-data envelope around all tool results, a SHA-256-pinned binary, and secrets in GCP Secret Manager
-- **Hosting:** Google Cloud Run with encrypted token persistence
-
-Public repo: **[nanoclaw](https://github.com/crossi-dev/nanoclaw)**.
-
-> Status: built, code public — an architecture and security piece; not yet deployed to a live Teams tenant.
-
-> **Built with** Claude Code · **Powered by** Claude (Anthropic) + Google Cloud.
+- [velora-mcp-demo](https://github.com/crossi-dev/velora-mcp-demo): a public MCP server with 50 of Velora's tools on sample data. Connect it from Claude, ChatGPT or Gemini, with no account.
+- [nanoclaw](https://github.com/crossi-dev/nanoclaw): a Microsoft Teams bot that reads Outlook mail and calendar, and asks before it sends or books anything. TypeScript and Claude.
+- [latam-tools](https://github.com/crossi-dev/latam-tools): nine free MCP tools for Argentine tax IDs, bank accounts, VAT and invoices.
 
 ---
 
-<p align="center"><i>Need something shipped? <a href="mailto:gestiones@somosvelora.com">gestiones@somosvelora.com</a> · <a href="https://cv.somosvelora.com">cv.somosvelora.com</a></i></p>
+I do this work with Claude Code: 8,614 commits on 178 days between March 4 and December 22, 2026, leaving out merges and bots.

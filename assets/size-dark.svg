@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 218" width="400" height="218" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">Lines of code by project</title>
+<desc id="d">Velora: 249,499 lines, 173,836 of app code and 75,663 of tests. Mapp AI Autos: 289,385 lines, 62,046 of app code and 227,339 of tests. Document readers: 13,215 lines, 6,648 of app code and 6,567 of tests.</desc>
+<text x="2" y="17" font-size="16" font-weight="600" fill="#f0f6fc">Lines of code</text>
+<rect x="2" y="32" width="11" height="11" rx="2" fill="#338ced"/><text x="19" y="42" font-size="14" fill="#9198a1">App code</text>
+<rect x="94" y="32" width="11" height="11" rx="2" fill="#00a888"/><text x="111" y="42" font-size="14" fill="#9198a1">Tests</text>
+<text x="2" y="72" font-size="15" fill="#f0f6fc">Velora</text>
+<rect x="2" y="80" width="187.0" height="18" fill="#338ced"/>
+<path d="M191.0 80H266.4a4.0 4.0 0 0 1 4.0 4.0V94.0a4.0 4.0 0 0 1 -4.0 4.0H191.0z" fill="#00a888"/>
+<text x="278.4" y="94" font-size="15" font-weight="600" fill="#f0f6fc">249,499</text>
+<text x="2" y="124" font-size="15" fill="#f0f6fc">Mapp AI Autos</text>
+<rect x="2" y="132" width="66.8" height="18" fill="#338ced"/>
+<path d="M70.8 132H309.3a4.0 4.0 0 0 1 4.0 4.0V146.0a4.0 4.0 0 0 1 -4.0 4.0H70.8z" fill="#00a888"/>
+<text x="321.3" y="146" font-size="15" font-weight="600" fill="#f0f6fc">289,385</text>
+<text x="2" y="176" font-size="15" fill="#f0f6fc">Document readers</text>
+<rect x="2" y="184" width="7.2" height="18" fill="#338ced"/>
+<path d="M11.2 184H13.7a2.5 2.5 0 0 1 2.5 2.5V199.5a2.5 2.5 0 0 1 -2.5 2.5H11.2z" fill="#00a888"/>
+<text x="24.2" y="198" font-size="15" font-weight="600" fill="#f0f6fc">13,215</text>
+<path d="M1.5 76V212" stroke="#3d444d" stroke-width="1"/></svg>
